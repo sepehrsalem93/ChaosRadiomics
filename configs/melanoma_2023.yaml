@@ -1,0 +1,23 @@
+# Malignant melanoma diagnosis ... (Biomed. Signal Process. Control 80, 2023).
+# No MATLAB code of this study was available; see METHODOLOGY_AUDIT.md.
+mode: melanoma_2023
+variant: source             # 2020 MATLAB functions, which fit the paper's Table 2
+segmentation: oracm         # or mask, to use the experts' outlines
+positive: melanoma
+seed: 0
+protocols: [historical, modern]
+models: [matlab_svm, matlab_knn, patternnet, feedforwardnet, fitnet]
+historical:
+  folds: 5
+  selection:                # done on ALL images, as published: leaks test data
+    method: nsga2           # or ga, pso, wwo (then remove n_features)
+    objective: network      # assumed form of the unpublished objective
+    n_features: 8
+modern:
+  folds: 5
+  repeats: 5
+  bootstrap: 1000
+  selection:                # repeated inside every training fold
+    method: nsga2
+    objective: network
+    n_features: 8

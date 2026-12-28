@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: If you use this software, cite this software version and the relevant paper below.
+title: ChaosRadiomics
+repository-code: https://github.com/sepehrsalem93/ChaosRadiomics
+type: software
+version: 0.2.0
+authors:
+  - family-names: Salem Ghahfarokhi
+    given-names: Sepehr
+references:
+  - type: article
+    title: >-
+      Human brain tumor diagnosis using the combination of the complexity
+      measures and texture features through magnetic resonance image
+    authors:
+      - family-names: Salem Ghahfarrokhi
+        given-names: Sepehr
+      - family-names: Khodadadi
+        given-names: Hamed
+    journal: Biomedical Signal Processing and Control
+    volume: 61
+    start: 102025
+    year: 2020
+    doi: 10.1016/j.bspc.2020.102025
+  - type: article
+    title: >-
+      Malignant melanoma diagnosis applying a machine learning method based on
+      the combination of nonlinear and texture features
+    authors:
+      - family-names: Salem Ghahfarrokhi
+        given-names: Sepehr
+      - family-names: Khodadadi
+        given-names: Hamed
+      - family-names: Ghadiri
+        given-names: Hamid
+      - family-names: Fattahi
+        given-names: Fariba
+    journal: Biomedical Signal Processing and Control
+    volume: 80
+    start: 104300
+    year: 2023
+    doi: 10.1016/j.bspc.2022.104300

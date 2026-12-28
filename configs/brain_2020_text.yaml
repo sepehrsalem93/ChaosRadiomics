@@ -1,0 +1,16 @@
+# Human brain tumor diagnosis ... (Biomed. Signal Process. Control 61, 2020).
+# As described in the text, including automatic segmentation. Check the masks.
+mode: brain_2020
+variant: text
+segmentation: fcm_threshold
+positive: glioma            # "malignant" in the paper; meningioma is "benign"
+seed: 0
+protocols: [historical, modern]
+models: [matlab_svm, matlab_knn, patternnet]
+historical:
+  runs: 10                  # "several times" in the paper; assumed
+  train_fraction: 0.8
+modern:
+  folds: 5
+  repeats: 5
+  bootstrap: 1000

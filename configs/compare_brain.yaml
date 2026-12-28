@@ -1,0 +1,11 @@
+# Published and enhanced features on the same images, folds and models.
+mode: compare_brain
+variant: both
+segmentation: mask
+positive: glioma
+seed: 0
+models: [logistic, svm, knn, boosting, patternnet]
+modern:
+  folds: 5
+  repeats: 5
+  bootstrap: 1000

@@ -1,0 +1,14 @@
+# Corrected features, leakage-safe evaluation, tuned models.
+mode: enhanced
+segmentation: mask
+positive: null              # set to glioma or melanoma
+seed: 0
+models: [logistic, svm, knn, naive_bayes, boosting, mlp]
+modern:
+  folds: 5
+  repeats: 5
+  bootstrap: 1000
+  tune: true                # grid search inside every training fold
+  ablation: true
+  ablation_models: [logistic, boosting]
+  leakage_check: true

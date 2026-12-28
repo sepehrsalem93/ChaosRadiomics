@@ -1,0 +1,32 @@
+# Every option, at its default value. Leave out anything you do not change.
+seed: 0
+
+# null: masks come from the manifest. fcm: segment the brightest region.
+segmentation: null
+clusters: 4                 # intensity groups for fcm
+
+features:
+  # Add "legacy" to also compute the 24 features of the original MATLAB code.
+  families: [contour, interior, texture, intensity, shape]
+  contour_points: 256
+  contour_sigma: 1.0        # pixels; removes the pixel staircase
+  min_radial_sd: 0.5        # pixels; below this a contour counts as a disc
+  entropy_m: 2
+  entropy_r: 0.2            # fraction of the standard deviation
+  permutation_order: 3
+  higuchi_kmax: 8
+  embedding_dim: 3          # or "auto" (false nearest neighbours)
+  embedding_delay: 4        # or "auto" (average mutual information)
+  wavelet: db4
+  dwt_levels: 5
+  glcm_bins: 16
+  max_refs: 500             # templates sampled for the entropy estimates
+  max_side: 256             # larger regions are shrunk to this many pixels
+
+evaluation:
+  positive: null            # name of the positive class; default: last by name
+  folds: 5
+  repeats: 5
+  bootstrap: 1000
+  models: [logistic, svm, knn, naive_bayes, boosting, mlp]
+  leakage_check: true       # also run an image-level split to show the gap
