@@ -62,5 +62,4 @@
     it but has never run. SLURM scripts were tested with a stand-in for `sbatch`.
 27. The download scripts were tested against a local server, not the real hosts.
 28. 2-D images only. Research software, not for clinical use.
-29. No licence has been chosen. The first commit still contains an MIT file added
-    in version 0.1.0; publish without that history if you decide otherwise.
+29. External datasets retain their own licences. See [DATASETS.md](DATASETS.md).

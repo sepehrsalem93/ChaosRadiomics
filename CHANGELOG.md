@@ -37,9 +37,8 @@
 - Two files with the same name in a dataset folder are an error, not a silent
   choice.
 
-### Removed
-- The MIT licence file added in 0.1.0. No licence has been chosen yet. The first
-  commit in the Git history still contains it.
+### Licensing
+- Adopted the MIT License for the public release.
 
 ## 0.1.0
 

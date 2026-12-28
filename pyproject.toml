@@ -7,6 +7,7 @@ name = "roi-complexity"
 dynamic = ["version"]
 description = "Chaos, fractal, entropy and texture features for segmented images, with leakage-safe evaluation"
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [{ name = "Sepehr Salem Ghahfarokhi" }]
 dependencies = [

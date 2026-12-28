@@ -3,6 +3,7 @@ message: If you use this software, cite this software version and the relevant p
 title: ChaosRadiomics
 repository-code: https://github.com/sepehrsalem93/ChaosRadiomics
 type: software
+license: MIT
 version: 0.2.0
 authors:
   - family-names: Salem Ghahfarokhi

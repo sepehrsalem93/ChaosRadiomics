@@ -173,8 +173,7 @@ python tools/validate.py    # the numbers in VALIDATION_REPORT.md
 
 ## Citation and licence
 
-Please cite the papers; see [`CITATION.cff`](CITATION.cff). No licence has been
-chosen yet, so all rights remain with the authors.
+ChaosRadiomics is available under the [MIT License](LICENSE). Please cite the software and relevant papers listed in [CITATION.cff](CITATION.cff).
 
 ## Share research use
 
