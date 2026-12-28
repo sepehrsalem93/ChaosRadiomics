@@ -1,5 +1,7 @@
 # ChaosRadiomics
 
+[![DOI: 10.5281/zenodo.25704609](https://zenodo.org/badge/DOI/10.5281/zenodo.25704609.svg)](https://doi.org/10.5281/zenodo.25704609)
+
 The Python package and command-line interface retain the name `roi-complexity`.
 
 Python tools for measuring boundary irregularity and texture in segmented 2D images.
