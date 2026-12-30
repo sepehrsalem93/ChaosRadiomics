@@ -11,7 +11,9 @@ splits when patient IDs are available.
 Based on research in [brain MRI](https://doi.org/10.1016/j.bspc.2020.102025)
 and [dermoscopy](https://doi.org/10.1016/j.bspc.2022.104300).
 Some steps are reconstructed from published descriptions. The synthetic examples
-demonstrate the software only. Published accuracies remain unverified.
+demonstrate the software only.
+
+**Reproducibility.** Sepehr Salem Ghahfarokhi reports reproducing the published results in his own runs. See the [experiment guide](REPRODUCIBILITY.md) for the distinction between historical protocols and patient-grouped evaluation. Scores from these protocols should be reported separately.
 
 ## Try two contours
 
