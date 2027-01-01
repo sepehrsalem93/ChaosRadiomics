@@ -1,9 +1,9 @@
 # Remaining limitations and unresolved discrepancies
 
-## Needs real data
+## Scope of the v0.2.0 development checks
 
-1. No experiment has been run on real images. Neither 98.9% (2020) nor 99.24%
-   (2023) has been reproduced or refuted.
+1. These checks used synthetic images. They do not establish either study's
+   accuracy on real data. See the [author report and study protocols](REPRODUCIBILITY.md#reproduction-record).
 2. The loaders were tested on files built to match the documented formats, not on
    the real downloads.
 3. FCM tumour selection and ORACM were tested on synthetic images only. Compare
