@@ -22,9 +22,9 @@ Octave.
 
 ## Summary
 
-1. **Neither published result has been reproduced or refuted.** The data could
-   not be downloaded in the development environment, so nothing has been run on
-   real images.
+1. **Audit scope.** Real images were unavailable in the development environment.
+   This audit covers implementation and protocol differences. The
+   [author report and study protocols](REPRODUCIBILITY.md#reproduction-record) are documented separately.
 2. **Text and code of [B] describe different methods.** Each published mode
    therefore has a `source` and a `text` variant.
 3. The 24 features of `Main_Code.m` are **verified**, including the wavelet and
