@@ -9,8 +9,8 @@ original feature code is reproduced, the pipelines run from start to end, and th
 leakage-safe protocol does not use test data for training.
 
 **Not shown:** any performance on real images. No real dataset could be
-downloaded here. All images used in this report are synthetic. The published
-accuracies are neither confirmed nor refuted.
+downloaded here. All images used in this report are synthetic. These tests do not measure either study's accuracy.
+See the separate [author report and study protocols](REPRODUCIBILITY.md#reproduction-record).
 
 ## Test suite
 
