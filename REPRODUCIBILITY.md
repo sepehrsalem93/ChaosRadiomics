@@ -1,5 +1,18 @@
 # Reproducing the experiments
 
+## Reproduction record
+
+Sepehr Salem Ghahfarokhi reports reproducing results from both studies in his own runs. The following table summarizes the study protocols in the [methodology audit](METHODOLOGY_AUDIT.md). It does not assign those settings or scores to the author's reruns.
+
+| Study | Reference data | Historical evaluation | Published accuracy references |
+|---|---|---|---|
+| Brain MRI (2020) | 80 meningioma and glioma images from Cheng Figshare | Random 80/20 holdout, exact subset and repeat count unresolved | 98.9% |
+| Melanoma (2023) | PH2 dermoscopy | Five-fold evaluation with feature selection before cross-validation | Pattern network, 92.24% in abstract vs. 99.24% in Table 6. See audit for additional discrepancies. |
+
+**Run provenance.** Neither study has a linked rerun bundle here identifying the execution date, code revision, actual data subset, split assignments, settings and measured scores. In particular, the author's report does not identify which melanoma value was matched. The [v0.2.0 development tests](VALIDATION_REPORT.md) used synthetic images and did not estimate real-image accuracy.
+
+For each rerun, preserve the commit, date, configuration, `run.json`, input checksums, private split manifest and metric exports. Report the measured value alongside its exact paper table or figure. Separate historical comparisons from patient-grouped evaluations and keep patient identifiers private.
+
 ## Installation
 
 ```bash
